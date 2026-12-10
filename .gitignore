@@ -1,0 +1,20 @@
+# Python virtual environments & caches
+.venv/
+**/__pycache__/
+*.pyc
+.vscode/
+
+# Transient runtime caches
+models/.cache/
+*.xnnpack_cache
+*.tmp
+
+# Android build artifacts & local secrets
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/keystore.properties
+android/keystore/*.jks
+android/.idea/
+android/*.iml

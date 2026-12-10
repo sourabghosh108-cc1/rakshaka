@@ -1,0 +1,14 @@
+# Gradle / Android build artifacts
+.gradle/
+build/
+app/build/
+local.properties
+keystore.properties
+keystore/*.jks
+*.apk
+*.ap_
+*.aab
+.idea/
+*.iml
+captures/
+.cxx/

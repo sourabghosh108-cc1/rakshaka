@@ -1,0 +1,10 @@
+{
+  "model_format": "onnx",
+  "model_id": "navgurukul-ai-labs/text-to-speech-en-IN-piper",
+  "model_type": "text-to-speech",
+  "files": {
+    "onnx": "en_IN-dataset=spicor-english-base=ljspeech-epochs=1089.onnx",
+    "json": "en_IN-dataset=spicor-english-base=ljspeech-epochs=1089.onnx.json"
+  },
+  "description": "Text to Speech ONNX model with Indian English voice built on Piper TTS"
+}

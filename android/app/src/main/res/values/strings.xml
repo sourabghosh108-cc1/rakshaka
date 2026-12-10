@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rakshaka</string>
+    <string name="app_tagline">Offline-First Emergency Response</string>
+
+    <string name="nav_home">Overview</string>
+    <string name="nav_contacts">Contacts</string>
+    <string name="nav_comms">Nearby &amp; AI</string>
+    <string name="nav_setup">Setup &amp; Diag</string>
+
+    <string name="accessibility_service_label">Rakshaka Hardware SOS Trigger</string>
+    <string name="accessibility_service_description">Detects continuous 5-second Volume UP press to activate emergency SOS and continuous 5-second Volume DOWN press to cancel SOS, including from background and lock screen. Does not monitor screen text or passwords.</string>
+
+    <string name="mode_dev_banner">TESTING MODE · Test Call Dest: +91 7602591642 (112/911 blocked)</string>
+    <string name="mode_prod_banner">PRODUCTION MODE · Verified Emergency Number Active</string>
+    <string name="sos_button_idle">ACTIVATE SOS</string>
+    <string name="sos_button_active">SOS ACTIVE</string>
+
+    <string name="proximity_disclaimer">Centralized radio/geographic radius policy. Testing Mode: 5 m–500 m; Production target: 500 m. BLE/Wi-Fi RSSI is affected by walls and orientation; GPS distance estimates are qualified by reported GPS accuracy.</string>
+</resources>

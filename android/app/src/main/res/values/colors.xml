@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Emergency-First Palette (high contrast, rapid visibility) -->
+    <color name="bg_primary">#0B0F17</color>
+    <color name="bg_surface">#141B29</color>
+    <color name="bg_surface_elevated">#1C2538</color>
+    <color name="border_subtle">#29354D</color>
+
+    <color name="text_primary">#F4F7FB</color>
+    <color name="text_secondary">#A6B3C9</color>
+    <color name="text_muted">#74839C</color>
+
+    <color name="sos_red">#E53935</color>
+    <color name="sos_red_dark">#B71C1C</color>
+    <color name="sos_red_glow">#3D161A</color>
+
+    <color name="status_ok">#2EBD85</color>
+    <color name="status_ok_bg">#123328</color>
+    <color name="status_warn">#F5A623</color>
+    <color name="status_warn_bg">#332712</color>
+    <color name="status_error">#FF5A5F</color>
+    <color name="status_error_bg">#361519</color>
+    <color name="status_neutral">#8FA0B8</color>
+    <color name="status_neutral_bg">#1E2738</color>
+
+    <color name="accent_blue">#4C9AFF</color>
+    <color name="accent_blue_bg">#132640</color>
+</resources>
